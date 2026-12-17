@@ -1,0 +1,1043 @@
+{
+ "categorias": [
+  "Iluminação e Horários",
+  "Cores, Tons e Paletas Atmosféricas",
+  "Composição, Foco e Enquadramento",
+  "Retoque, Beleza e Limpeza de Elementos",
+  "Estilos Específicos e Cenários",
+  "Trilhas, Montanhas e Ar Livre",
+  "Simulação de Lentes Óticas & Câmeras DSLR",
+  "Correção de Perfil de Lentes & Aberrações Óticas",
+  "Color Grading Cinematográfico & LUTs",
+  "Iluminação de Estúdio Comercial & Editorial",
+  "Especial do Guia"
+ ],
+ "presets": [
+  {
+   "categoria": "Iluminação e Horários",
+   "nome": "Hora Dourada Suave",
+   "numero": 1,
+   "prompt": "Edite esta foto com iluminação de hora dourada suave, sol baixo no horizonte, tons quentes dourados, brilho natural na pele, sombras suaves e profundidade sutil; qualidade profissional, 8K, foco nítido, sem aparência artificial."
+  },
+  {
+   "categoria": "Iluminação e Horários",
+   "nome": "Hora Azul Crepuscular",
+   "numero": 2,
+   "prompt": "Transforme a iluminação para hora azul logo após o pôr do sol, céu com tons de índigo e roxo suave, luz ambiente fria equilibrada, detalhes nas sombras preservados, contraste elegante; fotorrealista, resolução máxima."
+  },
+  {
+   "categoria": "Iluminação e Horários",
+   "nome": "Estúdio Rembrandt",
+   "numero": 3,
+   "prompt": "Aplique iluminação de estúdio suave tipo Rembrandt, luz principal a 45 graus, preenchimento leve, sem brilhos excessivos, textura natural da pele mantida, fundo neutro limpo; retrato profissional, 8K."
+  },
+  {
+   "categoria": "Iluminação e Horários",
+   "nome": "Luz Dramática de Paisagem",
+   "numero": 4,
+   "prompt": "Aplique iluminação dramática com contraste alto, raios de sol penetrando entre nuvens, luz dourada intensa, sombras definidas mas sem perda de detalhe, atmosfera épica; paisagem profissional, foco nítido."
+  },
+  {
+   "categoria": "Iluminação e Horários",
+   "nome": "Manhã Difusa e Névoa",
+   "numero": 5,
+   "prompt": "Aplique luz natural difusa de manhã cedo, névoa suave, tons pastéis claros, brilho delicado, sem reflexos fortes, clareza suave, sensação de tranquilidade; fotografia de natureza, 8K."
+  },
+  {
+   "categoria": "Iluminação e Horários",
+   "nome": "Noturno Urbano Cinematográfico",
+   "numero": 6,
+   "prompt": "Aplique iluminação noturna urbana cinematográfica, luzes de rua em tons âmbar e azul, reflexos em superfícies úmidas, grão sutil de filme 35mm, profundidade de campo reduzida, atmosfera misteriosa."
+  },
+  {
+   "categoria": "Iluminação e Horários",
+   "nome": "Luz Lateral Editorial",
+   "numero": 7,
+   "prompt": "Aplique luz lateral forte criando volume e textura, contornos definidos, sombras longas e elegantes, paleta de cores terrosas, contraste controlado; retrato artístico, qualidade de revista."
+  },
+  {
+   "categoria": "Iluminação e Horários",
+   "nome": "Luz de Janela Intimista",
+   "numero": 8,
+   "prompt": "Aplique luz de janela suave vinda do lado esquerdo, brilho suave nos cabelos, tons naturais quentes, sombras translúcidas, fundo levemente desfocado; retrato doméstico profissional."
+  },
+  {
+   "categoria": "Iluminação e Horários",
+   "nome": "Contra-Luz Mágico",
+   "numero": 9,
+   "prompt": "Aplique iluminação contra-luz com contorno brilhante ao redor do sujeito, silhueta suavemente iluminada, fundo com brilho dourado, exposição equilibrada entre sujeito e fundo; retrato mágico, 8K."
+  },
+  {
+   "categoria": "Iluminação e Horários",
+   "nome": "Luz Nublada Uniforme",
+   "numero": 10,
+   "prompt": "Aplique luz difusa nublada uniforme, sem sombras duras, fidelidade total de cores, clareza máxima, texturas detalhadas, brilho natural; fotografia de produto, fundo branco puro."
+  },
+  {
+   "categoria": "Iluminação e Horários",
+   "nome": "Aconchego à Luz de Velas",
+   "numero": 11,
+   "prompt": "Aplique iluminação de velas e luz quente ambiente, tons âmbar profundos, sombras quentes e aconchegantes, profundidade de campo rasa, atmosfera intimista e romântica; fotografia de interiores, 8K."
+  },
+  {
+   "categoria": "Iluminação e Horários",
+   "nome": "Raios Crepusculares (God Rays)",
+   "numero": 12,
+   "prompt": "Adicione luz de pôr do sol com raios crepusculares penetrando através de árvores ou janelas, partículas de poeira visíveis no ar, contraste equilibrado, atmosfera celestial; qualidade profissional."
+  },
+  {
+   "categoria": "Iluminação e Horários",
+   "nome": "Neon Cyberpunk Noturno",
+   "numero": 13,
+   "prompt": "Aplique iluminação de neon noturno, cores vibrantes de rosa, ciano e roxo refletindo no sujeito, sombras coloridas, contraste alto entre luz e escuridão; retrato urbano noturno, 8K."
+  },
+  {
+   "categoria": "Iluminação e Horários",
+   "nome": "Sol Filtrado de Meio-Dia",
+   "numero": 14,
+   "prompt": "Ajuste a foto para luz de meio-dia filtrada por sombra de árvore, padrões de luz e sombra no sujeito, tons verdes naturais, contraste moderado, texturas realçadas; retrato ao ar livre, qualidade editorial."
+  },
+  {
+   "categoria": "Iluminação e Horários",
+   "nome": "Luar Prateado Noturno",
+   "numero": 15,
+   "prompt": "Aplique iluminação de luar prateada, tons frios azulados, sombras suaves com detalhes preservados, céu estrelado visível, exposição longa simulada com nitidez; fotografia noturna de paisagem, 8K."
+  },
+  {
+   "categoria": "Iluminação e Horários",
+   "nome": "Flash Direto de Evento",
+   "numero": 16,
+   "prompt": "Aplique iluminação de flash direto com rebatimento suave, sombras controladas, cores naturais, olhos com brilho definido, fundo ligeiramente escurecido para destacar o sujeito; retrato profissional."
+  },
+  {
+   "categoria": "Iluminação e Horários",
+   "nome": "Nascer do Sol Matinal",
+   "numero": 17,
+   "prompt": "Aplique iluminação de nascer do sol com névoa matinal, tons rosa e laranja suaves, raios de sol baixos alongando sombras, atmosfera fresca e renovadora; paisagem matinal editorial."
+  },
+  {
+   "categoria": "Iluminação e Horários",
+   "nome": "Beauty Dish de Estúdio",
+   "numero": 18,
+   "prompt": "Aplique luz de estúdio com beauty dish, iluminação suave e envolvente no rosto, sombras mínimas sob o queixo, textura da pele preservada, brilho natural nos lábios e olhos; retrato de beleza, 8K."
+  },
+  {
+   "categoria": "Iluminação e Horários",
+   "nome": "Luz Dramática de Tempestade",
+   "numero": 19,
+   "prompt": "Aplique iluminação de tempestade com luz filtrada por nuvens escuras, contraste dramático entre céu escuro e paisagem iluminada, tons frios com toques de luz quente no horizonte; atmosfera poderosa."
+  },
+  {
+   "categoria": "Iluminação e Horários",
+   "nome": "Ambiência Multimídia",
+   "numero": 20,
+   "prompt": "Ajuste para luz de ambiência com múltiplas fontes (lâmpada + luz natural + tela), temperatura de cor distinta por fonte, equilíbrio de branco harmonizado, profundidade visual rica; estilo de vida cinematográfico."
+  },
+  {
+   "categoria": "Cores, Tons e Paletas Atmosféricas",
+   "nome": "Cinematográfico Portra 400",
+   "numero": 21,
+   "prompt": "Aplique paleta de cores cinematográfica com tons terrosos profundos, verdes suaves e laranjas quentes, saturação moderada, contraste suave, grão leve de filme Kodak Portra 400; 8K."
+  },
+  {
+   "categoria": "Cores, Tons e Paletas Atmosféricas",
+   "nome": "Vibrante Natural de Viagem",
+   "numero": 22,
+   "prompt": "Aplique estilo vibrante mas natural: aumente a saturação seletiva sem exagerar, brancos puros, pretos profundos, tons de pele fiéis, detalhes em todas as áreas; fotografia de viagem profissional."
+  },
+  {
+   "categoria": "Cores, Tons e Paletas Atmosféricas",
+   "nome": "Preto e Branco Clássico",
+   "numero": 23,
+   "prompt": "Aplique tom monocromático clássico: preto e branco com gama suave, contraste médio, tons de cinza ricos, brilho nos destaques, sombras com profundidade; retrato atemporal estilo Ansel Adams."
+  },
+  {
+   "categoria": "Cores, Tons e Paletas Atmosféricas",
+   "nome": "Pastéis Suaves de Sonho",
+   "numero": 24,
+   "prompt": "Aplique cores pastéis suaves: rosas, azuis claros e amarelos suaves, brilho levemente aumentado, contraste reduzido, névoa sutil, sensação de sonho; fotografia de casamento, 8K."
+  },
+  {
+   "categoria": "Cores, Tons e Paletas Atmosféricas",
+   "nome": "Frio e Minimalista",
+   "numero": 25,
+   "prompt": "Aplique estilo frio e elegante: tons de azul, cinza e prata, brancos brilhantes, sombras com tom azulado, clareza máxima, paleta minimalista; arquitetura profissional."
+  },
+  {
+   "categoria": "Cores, Tons e Paletas Atmosféricas",
+   "nome": "Cores Ousadas de Moda",
+   "numero": 26,
+   "prompt": "Aplique cores saturadas e ousadas: vermelhos intensos, azuis profundos, verdes vibrantes, contraste alto, detalhes preservados, sem perda de realismo; fotografia de moda editorial."
+  },
+  {
+   "categoria": "Cores, Tons e Paletas Atmosféricas",
+   "nome": "Vintage Anos 70",
+   "numero": 27,
+   "prompt": "Aplique tom vintage anos 70: tons amarelados suaves, leve desbotamento, contraste suave, grão de filme, cores levemente desviadas para quente; retrato nostálgico e autêntico."
+  },
+  {
+   "categoria": "Cores, Tons e Paletas Atmosféricas",
+   "nome": "Cores Complementares Épicas",
+   "numero": 28,
+   "prompt": "Aplique estilo dramático de cores complementares: laranja intenso contra azul profundo, contraste alto, separação clara de planos, brilho equilibrado; paisagem épica, 8K."
+  },
+  {
+   "categoria": "Cores, Tons e Paletas Atmosféricas",
+   "nome": "Paleta Neutra Luxuosa",
+   "numero": 29,
+   "prompt": "Aplique paleta neutra sofisticada: beges, marrons claros, brancos cremosos, pretos suaves, sem cores chamativas, texturas em destaque; fotografia de interiores luxuosa."
+  },
+  {
+   "categoria": "Cores, Tons e Paletas Atmosféricas",
+   "nome": "Harmonia Verde e Dourado",
+   "numero": 30,
+   "prompt": "Ajuste para tons de verde e dourado harmoniosos: folhagem rica com luz dourada filtrando, contraste suave, profundidade de campo média; fotografia de natureza mágica, foco nítido."
+  },
+  {
+   "categoria": "Cores, Tons e Paletas Atmosféricas",
+   "nome": "Estilo Analógico Kodachrome",
+   "numero": 31,
+   "prompt": "Aplique estilo filme Kodachrome: cores ricas e saturadas, vermelhos profundos, azuis vibrantes, contraste alto, grão fino, aparência de slide fotográfico; fotografia analógica de arquivo."
+  },
+  {
+   "categoria": "Cores, Tons e Paletas Atmosféricas",
+   "nome": "Sépia com Ponto de Cor",
+   "numero": 32,
+   "prompt": "Aplique tom sépia elegante com toques de cor: base sépia quente, elementos selecionados mantidos em cor natural, contraste suave, textura de papel fotográfico antigo; retrato vintage."
+  },
+  {
+   "categoria": "Cores, Tons e Paletas Atmosféricas",
+   "nome": "Split Toning Hollywood",
+   "numero": 33,
+   "prompt": "Aplique paleta dual-tom (split toning): sombras em azul profundo, destaques em laranja quente, equilíbrio perfeito entre os dois tons, saturação controlada; fotografia cinematográfica."
+  },
+  {
+   "categoria": "Cores, Tons e Paletas Atmosféricas",
+   "nome": "Dessaturado com Cor Focal",
+   "numero": 34,
+   "prompt": "Aplique cores dessaturadas com ponto focal: imagem geral com baixa saturação, um elemento chave mantido em cor vibrante, contraste moderado, destaque impactante; fotografia conceitual."
+  },
+  {
+   "categoria": "Cores, Tons e Paletas Atmosféricas",
+   "nome": "Verde-Esmeralda Tropical",
+   "numero": 35,
+   "prompt": "Aplique tom verde-esmeralda profundo: verdes ricos e saturados, sombras com tom esverdeado, destaques dourados, atmosfera de floresta tropical úmida; fotografia de natureza, 8K."
+  },
+  {
+   "categoria": "Cores, Tons e Paletas Atmosféricas",
+   "nome": "Paleta Outonal Acolhedora",
+   "numero": 36,
+   "prompt": "Aplique paleta outonal: tons de laranja, vermelho, amarelo e marrom quentes, saturação rica, contraste suave, luz dourada filtrando folhas; atmosfera acolhedora e nostálgica."
+  },
+  {
+   "categoria": "Cores, Tons e Paletas Atmosféricas",
+   "nome": "Preto e Branco High-Key",
+   "numero": 37,
+   "prompt": "Aplique estilo preto e branco de alto contraste (high-key): brancos dominantes, pretos profundos, poucos tons de cinza intermediários, linhas gráficas fortes; qualidade de galeria de arte."
+  },
+  {
+   "categoria": "Cores, Tons e Paletas Atmosféricas",
+   "nome": "Moody Sombrio Fine Art",
+   "numero": 38,
+   "prompt": "Aplique tom moody sombrio e rico: cores profundas e dessaturadas, sombras intensas com detalhes preservados, destaques quentes e suaves, atmosfera misteriosa; retrato fine art."
+  },
+  {
+   "categoria": "Cores, Tons e Paletas Atmosféricas",
+   "nome": "Paleta Candy Color",
+   "numero": 39,
+   "prompt": "Aplique paleta candy color: tons de rosa bebê, azul céu, amarelo manteiga e menta, brilho alto, contraste baixo, aparência doce e lúdica; fotografia de moda jovem editorial."
+  },
+  {
+   "categoria": "Cores, Tons e Paletas Atmosféricas",
+   "nome": "Filme Fuji Velvia",
+   "numero": 40,
+   "prompt": "Aplique tom de filme Fuji Velvia: cores ultra-saturadas mas naturais, verdes intensos, vermelhos vibrantes, céus azuis profundos, contraste alto, grão fino; paisagem profissional."
+  },
+  {
+   "categoria": "Composição, Foco e Enquadramento",
+   "nome": "Desfoque Bokeh e Regra dos Terços",
+   "numero": 41,
+   "prompt": "Aplique profundidade de campo rasa, sujeito perfeitamente nítido, fundo desfocado suave (bokeh circular), enquadramento em regra dos terços; retrato profissional, 8K."
+  },
+  {
+   "categoria": "Composição, Foco e Enquadramento",
+   "nome": "Nitidez Seletiva em Camadas",
+   "numero": 42,
+   "prompt": "Aumente a nitidez seletiva: detalhes no primeiro plano nítidos, segundo plano suavemente desfocado, fundo com bokeh elegante, sem perda de naturalidade; paisagem em camadas."
+  },
+  {
+   "categoria": "Composição, Foco e Enquadramento",
+   "nome": "Correção de Horizonte e Corte 16:9",
+   "numero": 43,
+   "prompt": "Corrija o enquadramento: alinhe a linha do horizonte perfeitamente, remova elementos distraentes das bordas, recorte para proporção 16:9 cinematográfica, destaque o sujeito centralizado."
+  },
+  {
+   "categoria": "Composição, Foco e Enquadramento",
+   "nome": "Efeito Tilt-Shift Urbano",
+   "numero": 44,
+   "prompt": "Aplique efeito tilt-shift sutil: desfoque suave nas bordas e nas áreas superior/inferior, centro nítido, sensação de miniatura elegante, cores brilhantes mas naturais; vista urbana."
+  },
+  {
+   "categoria": "Composição, Foco e Enquadramento",
+   "nome": "Moldura Natural de Vegetação",
+   "numero": 45,
+   "prompt": "Ajuste o enquadramento com moldura natural: use elementos ao redor para direcionar o olhar ao sujeito, desfoque leve na moldura, foco nítido no centro, profundidade aprimorada; retrato na natureza."
+  },
+  {
+   "categoria": "Composição, Foco e Enquadramento",
+   "nome": "Foco Total (f/8) Arquitetônico",
+   "numero": 46,
+   "prompt": "Aplique profundidade de campo ampla: tudo nítido do primeiro ao último plano, foco em f/8, máxima clareza, detalhes em cada elemento, cores fiéis; fotografia de arquitetura e imóveis."
+  },
+  {
+   "categoria": "Composição, Foco e Enquadramento",
+   "nome": "Desfoque de Movimento Dinâmico",
+   "numero": 47,
+   "prompt": "Aplique desfoque de movimento suave no fundo: sujeito parado nítido, movimento natural e elegante no fundo, contraste entre imobilidade e dinâmica, exposição equilibrada; retrato urbano."
+  },
+  {
+   "categoria": "Composição, Foco e Enquadramento",
+   "nome": "Enquadramento Redes Sociais 4:5",
+   "numero": 48,
+   "prompt": "Ajuste a proporção para 4:5 para redes sociais: recorte harmonioso, sujeito posicionado com respiração visual, detalhes importantes preservados, brilho e cor otimizados para tela."
+  },
+  {
+   "categoria": "Composição, Foco e Enquadramento",
+   "nome": "Cor Seletiva Conceitual",
+   "numero": 49,
+   "prompt": "Aplique seletividade de cor: mantenha uma cor chave viva, transforme o restante em preto e branco com tons ricos, contraste elegante, destaque impactante; fotografia conceitual."
+  },
+  {
+   "categoria": "Composição, Foco e Enquadramento",
+   "nome": "Close-Up Texturizado",
+   "numero": 50,
+   "prompt": "Ajuste para plano detalhado em primeiro plano: textura nítida, luz realçando detalhes, fundo suavemente desfocado, transição gradual entre planos; fotografia de close-up profissional."
+  },
+  {
+   "categoria": "Composição, Foco e Enquadramento",
+   "nome": "Lente Grande Angular 24mm",
+   "numero": 51,
+   "prompt": "Simule fotografia com lente grande angular 24mm: perspectiva ampla, distorção nas bordas controlada, profundidade de campo ampla, linhas convergentes dramáticas; arquitetura."
+  },
+  {
+   "categoria": "Composição, Foco e Enquadramento",
+   "nome": "Olho de Peixe Criativo",
+   "numero": 52,
+   "prompt": "Aplique efeito de lente olho de peixe sutil: curvatura controlada nas bordas, centro nítido, cores vibrantes, perspectiva divertida e dinâmica; fotografia criativa urbana."
+  },
+  {
+   "categoria": "Composição, Foco e Enquadramento",
+   "nome": "Simetria Arquitetônica Perfeita",
+   "numero": 53,
+   "prompt": "Ajuste para composição simétrica perfeita: alinhe elementos centrais com precisão milimétrica, espelhamento visual harmonioso, cores equilibradas em ambos os lados; minimalismo."
+  },
+  {
+   "categoria": "Composição, Foco e Enquadramento",
+   "nome": "Linhas Guias de Paisagem",
+   "numero": 54,
+   "prompt": "Realce linhas guias naturais: estradas ou rios que conduzem o olhar do primeiro plano ao ponto focal, profundidade aprimorada, nitidez seletiva ao longo da linha; paisagem imersiva."
+  },
+  {
+   "categoria": "Composição, Foco e Enquadramento",
+   "nome": "Múltipla Exposição Artística",
+   "numero": 55,
+   "prompt": "Aplique efeito de múltipla exposição artística: duas imagens sobrepostas com transparência controlada, fusão harmoniosa de elementos, contraste equilibrado; fotografia artística conceitual."
+  },
+  {
+   "categoria": "Composição, Foco e Enquadramento",
+   "nome": "Macro Extremo",
+   "numero": 56,
+   "prompt": "Ajuste para enquadramento de close-up extremo (macro): detalhes mínimos nítidos, texturas ampliadas, profundidade de campo extremamente rasa, luz que revela padrões invisíveis, macro profissional, 8K."
+  },
+  {
+   "categoria": "Composição, Foco e Enquadramento",
+   "nome": "Perspectiva Baixa (Worm's Eye)",
+   "numero": 57,
+   "prompt": "Altere para perspectiva de baixo ângulo: câmera baixa olhando para cima, sujeito imponente e heroico, céu como fundo dominante, linhas verticais dramáticas; retrato de poder e impacto."
+  },
+  {
+   "categoria": "Composição, Foco e Enquadramento",
+   "nome": "Visão Aérea (Bird's Eye / Flat Lay)",
+   "numero": 58,
+   "prompt": "Altere para perspectiva de alto ângulo: visão de cima para baixo, padrões geométricos revelados, composição gráfica, cores organizadas em formas; fotografia aérea e flat lay profissional."
+  },
+  {
+   "categoria": "Composição, Foco e Enquadramento",
+   "nome": "Zoom Burst Radial",
+   "numero": 59,
+   "prompt": "Aplique efeito de zoom explosivo (zoom burst): centro nítido, linhas de movimento radial do centro para as bordas, sensação de velocidade e energia; fotografia de ação e concerto."
+  },
+  {
+   "categoria": "Composição, Foco e Enquadramento",
+   "nome": "Espaço Negativo Minimalista",
+   "numero": 60,
+   "prompt": "Ajuste para composição com espaço negativo: sujeito pequeno em um canto, vasto espaço vazio ao redor, minimalismo poderoso, respiração visual, impacto emocional; fotografia artística."
+  },
+  {
+   "categoria": "Retoque, Beleza e Limpeza de Elementos",
+   "nome": "Retoque de Pele Natural",
+   "numero": 61,
+   "prompt": "Faça um retoque de pele profissional: suavize imperfeições mantendo textura natural, remova reflexos indesejados, ilumine olhos suavemente, mantenha tons de pele fiéis; sem aparência plástica, 8K."
+  },
+  {
+   "categoria": "Retoque, Beleza e Limpeza de Elementos",
+   "nome": "Remoção de Objetos e Distrações",
+   "numero": 62,
+   "prompt": "Remova objetos distraentes: elimine fios soltos, lixo, cabos e pessoas indesejadas no fundo; preencha de forma invisível com o ambiente ao redor, sem marcas de edição; fotorrealista."
+  },
+  {
+   "categoria": "Retoque, Beleza e Limpeza de Elementos",
+   "nome": "Recuperação de Sombras",
+   "numero": 63,
+   "prompt": "Recupere detalhes em áreas escuras: levante sombras com controle, preserve contraste, não introduza ruído, mantenha atmosfera original; foto subexposta recuperada com qualidade."
+  },
+  {
+   "categoria": "Retoque, Beleza e Limpeza de Elementos",
+   "nome": "Recuperação de Altas Luzes",
+   "numero": 64,
+   "prompt": "Reduza brilhos sem perder informação: recupere detalhes em céus claros e roupas brancas, equilíbrio entre brilho e sombra, sem tons acinzentados; correção de superexposição."
+  },
+  {
+   "categoria": "Retoque, Beleza e Limpeza de Elementos",
+   "nome": "Realce de Olhar Natural",
+   "numero": 65,
+   "prompt": "Aprimore olhos com naturalidade: clareie levemente a íris, realce brilho central, escureça suavemente a sobrancelha, não exagere; mantenha formato original e olhar autêntico."
+  },
+  {
+   "categoria": "Retoque, Beleza e Limpeza de Elementos",
+   "nome": "Ajuste Corporal Sutil",
+   "numero": 66,
+   "prompt": "Aplique retoque corporal sutil: preserve proporções reais, suavize apenas distorções de lente, mantenha silhueta autêntica, sem alterar identidade ou feições; retrato respeitoso."
+  },
+  {
+   "categoria": "Retoque, Beleza e Limpeza de Elementos",
+   "nome": "Limpeza de Fundo de Produto",
+   "numero": 67,
+   "prompt": "Execute limpeza de fundo: remova manchas, reflexos e elementos estranhos, mantenha textura e iluminação originais, transição perfeita; fotografia de produto, fundo impecável."
+  },
+  {
+   "categoria": "Retoque, Beleza e Limpeza de Elementos",
+   "nome": "Denoiser e Nitidez Noturna",
+   "numero": 68,
+   "prompt": "Remova ruído e granulação indesejada: preserve detalhes finos, suavize grão digital, mantenha nitidez, qualidade limpa mesmo em baixa luz; foto noturna aprimorada."
+  },
+  {
+   "categoria": "Retoque, Beleza e Limpeza de Elementos",
+   "nome": "Tratamento de Cabelo",
+   "numero": 69,
+   "prompt": "Aprimore cabelo com fidelidade: realce brilho natural, separe fios emaranhados digitalmente, preserve volume e textura, sem aparência artificial; retrato editorial."
+  },
+  {
+   "categoria": "Retoque, Beleza e Limpeza de Elementos",
+   "nome": "Harmonização de Grupo",
+   "numero": 70,
+   "prompt": "Execute retoque de grupo: iguale iluminação e tons de pele entre todos, harmonize brilho e contraste, nenhum elemento parece colado; foto de grupo coesa e profissional."
+  },
+  {
+   "categoria": "Retoque, Beleza e Limpeza de Elementos",
+   "nome": "Clareamento Dental Natural",
+   "numero": 71,
+   "prompt": "Execute clareamento dental profissional: dentes mais brancos mantendo aparência natural, sem exagero de brancura, preserve translucidez do esmalte, harmonia com tom de pele."
+  },
+  {
+   "categoria": "Retoque, Beleza e Limpeza de Elementos",
+   "nome": "Correção de Distorção de Lente",
+   "numero": 72,
+   "prompt": "Aplique correção de distorção de lente: endireite linhas verticais e horizontais, corrija barrel distortion, preserve proporções reais do sujeito, sem estiramento artificial."
+  },
+  {
+   "categoria": "Retoque, Beleza e Limpeza de Elementos",
+   "nome": "Maquiagem Digital Sutil",
+   "numero": 73,
+   "prompt": "Aplique retoque de maquiagem digital: realce sutilmente sombras, blush e batom, mantenha aparência de maquiagem natural, sem exagero, pele com viço saudável; retrato de beleza."
+  },
+  {
+   "categoria": "Retoque, Beleza e Limpeza de Elementos",
+   "nome": "Suavização de Linhas de Expressão",
+   "numero": 74,
+   "prompt": "Execute remoção de rugas e linhas com sutileza: suavize linhas finas mantendo a expressão e personalidade do rosto, não apague características naturais; retrato jovem e autêntico."
+  },
+  {
+   "categoria": "Retoque, Beleza e Limpeza de Elementos",
+   "nome": "Uniformização de Tom de Pele",
+   "numero": 75,
+   "prompt": "Aplique correção de cores de pele: uniformize tons de pele irregulares, elimine manchas de cor (vermelhidão, amarelamento), preserve o subtom natural; fidelidade étnica."
+  },
+  {
+   "categoria": "Retoque, Beleza e Limpeza de Elementos",
+   "nome": "Detalhamento de Mãos e Unhas",
+   "numero": 76,
+   "prompt": "Execute aperfeiçoamento de mãos e unhas: suavize rugas das mãos, unhas com aparência limpa e natural, sem alongamento artificial, harmonia com o corpo; close-up de joias."
+  },
+  {
+   "categoria": "Retoque, Beleza e Limpeza de Elementos",
+   "nome": "Remoção de Reflexos em Óculos",
+   "numero": 77,
+   "prompt": "Execute remoção de reflexos em óculos: elimine reflexos de luz nas lentes, preserve a transparência e cor dos óculos, olhos visíveis através das lentes com naturalidade."
+  },
+  {
+   "categoria": "Retoque, Beleza e Limpeza de Elementos",
+   "nome": "Substituição Integrada de Céu",
+   "numero": 78,
+   "prompt": "Faça o retoque de fundo de céu: substitua céu nublado por céu dramático com nuvens, iluminação consistente com a cena original, horizonte perfeitamente integrado; paisagem."
+  },
+  {
+   "categoria": "Retoque, Beleza e Limpeza de Elementos",
+   "nome": "Simulação de Lente 85mm f/1.4",
+   "numero": 79,
+   "prompt": "Aplique suavização de fundo (background blur): desfoque controlado do fundo para separar o sujeito, simulação de lente 85mm f/1.4, bokeh circular suave, sem halos ao redor do sujeito."
+  },
+  {
+   "categoria": "Retoque, Beleza e Limpeza de Elementos",
+   "nome": "Correção de Olhos Vermelhos",
+   "numero": 80,
+   "prompt": "Aplique correção de olhos vermelhos e brilho: elimine olhos vermelhos de flash, restaure cor natural da íris, adicione catchlight natural, simetria entre os dois olhos; retrato com flash."
+  },
+  {
+   "categoria": "Estilos Específicos e Cenários",
+   "nome": "Fotografia de Casamento Elegante",
+   "numero": 81,
+   "prompt": "Edite em estilo fotografia de casamento elegante: luz suave, tons quentes suaves, bokeh abundante, foco nas emoções, cores românticas, detalhes nítidos, atmosfera acolhedora; 8K."
+  },
+  {
+   "categoria": "Estilos Específicos e Cenários",
+   "nome": "E-Commerce e Produto Premium",
+   "numero": 82,
+   "prompt": "Edite para fotografia de produto premium: iluminação estúdio controlada, reflexos limpos, fundo branco puro ou cinza suave, textura do material realçada, sem sombras duras; e-commerce."
+  },
+  {
+   "categoria": "Estilos Específicos e Cenários",
+   "nome": "Retrato Editorial Vogue",
+   "numero": 83,
+   "prompt": "Edite em estilo retrato editorial de revista: iluminação dramática, paleta ousada, composição forte, contraste marcante, grão sutil de filme, atitude visual; qualidade capa de revista."
+  },
+  {
+   "categoria": "Estilos Específicos e Cenários",
+   "nome": "Paisagem de Viagem Imersiva",
+   "numero": 84,
+   "prompt": "Transforme em paisagem de viagem imersiva: cores vibrantes mas naturais, céu com nuvens dramáticas, primeiro plano convidativo, profundidade perceptível, sensação de presença real."
+  },
+  {
+   "categoria": "Estilos Específicos e Cenários",
+   "nome": "Look Cinematográfico 35mm",
+   "numero": 85,
+   "prompt": "Aplique estilo cinematográfico 35mm: grão fino, faixa preta letterbox, cores com tom de filme, contraste suave, luz levemente dourada, atmosfera de memória atemporal."
+  },
+  {
+   "categoria": "Estilos Específicos e Cenários",
+   "nome": "Fotografia Gastronômica",
+   "numero": 86,
+   "prompt": "Edite para fotografia gastronômica apetitosa: cores ricas e naturais, brilho suave em alimentos úmidos, sombras que dão volume, foco no prato principal, fundo desfocado; cardápio."
+  },
+  {
+   "categoria": "Estilos Específicos e Cenários",
+   "nome": "Arquitetura Moderna Imobiliária",
+   "numero": 87,
+   "prompt": "Ajuste para arquitetura moderna: linhas retas perfeitamente alinhadas, luz natural realçando formas, contraste entre luz e sombra, tons frios e limpos, sem distorção de lente; imobiliária."
+  },
+  {
+   "categoria": "Estilos Específicos e Cenários",
+   "nome": "Retrato Documental Autêntico",
+   "numero": 88,
+   "prompt": "Ajuste para retrato documental autêntico: sem filtros excessivos, texturas reais, iluminação do ambiente, emoção visível, cores fiéis, sem idealização artificial; foto narrativa."
+  },
+  {
+   "categoria": "Estilos Específicos e Cenários",
+   "nome": "Micro Detalhes da Natureza",
+   "numero": 89,
+   "prompt": "Ajuste para natureza com detalhe micro: foco nítido extremo em texturas, luz que revela detalhes, fundo escuro e limpo, cor saturada com moderação, profundidade mínima; close-up de folhas/gotas."
+  },
+  {
+   "categoria": "Estilos Específicos e Cenários",
+   "nome": "Noturno Urbano Sem Ruído",
+   "numero": 90,
+   "prompt": "Edite para fotografia noturna urbana limpa: sem ruído, luzes com brilho controlado, céu escuro sem manchas, contraste entre luzes e sombras, movimento suave no tráfego; cidade nítida."
+  },
+  {
+   "categoria": "Estilos Específicos e Cenários",
+   "nome": "Alta Costura Escultural",
+   "numero": 91,
+   "prompt": "Edite em estilo fotografia de moda editorial de alta costura: poses dramáticas, fundo minimalista, iluminação de estúdio escultural, cores ousadas e contrastantes, grão fino; 8K."
+  },
+  {
+   "categoria": "Estilos Específicos e Cenários",
+   "nome": "Street Photography Tri-X 400",
+   "numero": 92,
+   "prompt": "Transforme em retrato de rua (street photography) preto e branco: momento decisivo capturado, expressões autênticas, contraste rico, grão de filme Tri-X 400, composição espontânea."
+  },
+  {
+   "categoria": "Estilos Específicos e Cenários",
+   "nome": "Fotografia Subaquática Cristalina",
+   "numero": 93,
+   "prompt": "Edite para fotografia subaquática profissional: tons azul-turquesa cristalinos, raios de sol penetrando a água, bolhas suspensas, cores vibrantes preservadas, nitidez sem refração."
+  },
+  {
+   "categoria": "Estilos Específicos e Cenários",
+   "nome": "Esportes de Ação Congelada",
+   "numero": 94,
+   "prompt": "Edite para fotografia de esportes de ação: congelamento perfeito do movimento, nitidez extrema no atleta, fundo com desfoque de movimento (panning), cores vibrantes do uniforme; revista esportiva."
+  },
+  {
+   "categoria": "Estilos Específicos e Cenários",
+   "nome": "Retrato Fine Art de Museu",
+   "numero": 95,
+   "prompt": "Transforme em retrato fine art em preto e branco: iluminação escultural, tons de cinza ricos de dez níveis, textura da pele detalhada, sombras profundas com detalhe; galeria de arte."
+  },
+  {
+   "categoria": "Estilos Específicos e Cenários",
+   "nome": "Bebê e Família Acolhedor",
+   "numero": 96,
+   "prompt": "Edite para fotografia de bebê e família: luz suave e envolvente, tons de pele quentes e naturais, expressões autênticas capturadas, fundo neutro e limpo, atmosfera de amor; estúdio familiar, 8K."
+  },
+  {
+   "categoria": "Estilos Específicos e Cenários",
+   "nome": "Blue Hour Urbano",
+   "numero": 97,
+   "prompt": "Ajuste para paisagem urbana ao entardecer (blue hour urbano): luzes da cidade acendendo, céu azul profundo com toques alaranjados, reflexos em vidros e asfalto; arquitetura premiada."
+  },
+  {
+   "categoria": "Estilos Específicos e Cenários",
+   "nome": "Vida Selvagem National Geographic",
+   "numero": 98,
+   "prompt": "Edite em estilo fotografia de animais selvagens: pelo/plumagem com textura hiper-realista, olhar nítido e expressivo, fundo de habitat natural desfocado, luz dourada matinal; estilo National Geographic."
+  },
+  {
+   "categoria": "Estilos Específicos e Cenários",
+   "nome": "Retrato Corporativo LinkedIn",
+   "numero": 99,
+   "prompt": "Ajuste para retrato corporativo profissional: fundo neutro de escritório desfocado, iluminação de estúdio lisonjeira, expressão confiante e acessível, cores corporativas sóbrias; LinkedIn profissional."
+  },
+  {
+   "categoria": "Estilos Específicos e Cenários",
+   "nome": "Drone Aéreo Cinematográfico",
+   "numero": 100,
+   "prompt": "Transforme em fotografia de drone aérea cinematográfica: padrões geométricos da terra vistos de cima, cores vibrantes de campos e rios, sombras longas de hora dourada; qualidade BBC/Netflix, 8K."
+  },
+  {
+   "categoria": "Trilhas, Montanhas e Ar Livre",
+   "nome": "Amanhecer Dourado na Montanha",
+   "numero": 101,
+   "prompt": "Aplique luz suave da golden hour nas montanhas, aumento de contraste local, realce nos tons dourados e laranjas do sol nascente, sombras profundas e detalhadas, clareza moderada para destacar a textura das rochas, saturação sutil nas folhagens, granulação fina estilo filme analógico."
+  },
+  {
+   "categoria": "Trilhas, Montanhas e Ar Livre",
+   "nome": "Nevoeiro Místico na Floresta",
+   "numero": 102,
+   "prompt": "Aplique efeito de névoa densa entre as árvores da trilha, redução de contraste geral, tons frios e azulados predominantes, realce nos brancos difusos da neblina, nitidez suave nas árvores em primeiro plano com desfoque progressivo (bokeh) ao fundo, atmosfera misteriosa e melancólica."
+  },
+  {
+   "categoria": "Trilhas, Montanhas e Ar Livre",
+   "nome": "Céu Dramático de Tempestade",
+   "numero": 103,
+   "prompt": "Adicione nuvens de tempestade escuras e dramáticas sobre os picos da montanha, aumento dramático na textura e clareza das nuvens, vinheta escura nas bordas, realce nos tons de cinza e azul-marinho, saturação reduzida exceto em um ponto de luz solar isolado cortando a paisagem."
+  },
+  {
+   "categoria": "Trilhas, Montanhas e Ar Livre",
+   "nome": "Sol do Meio-Dia Intenso",
+   "numero": 104,
+   "prompt": "Ajuste para luz solar forte de meio-dia em trilha alpina, sombras acentuadas porém detalhadas (recuperação leve nas sombras), realces controlados, saturação vibrante do céu azul profundo, contraste equilibrado para destacar a poeira e o terreno seco, nitidez cristalina."
+  },
+  {
+   "categoria": "Trilhas, Montanhas e Ar Livre",
+   "nome": "Trilha Noturna sob Via Láctea",
+   "numero": 105,
+   "prompt": "Edite como fotografia noturna em montanha, céu estrelado com realce profundo na Via Láctea, redução de ruído avançada nas áreas escuras, temperatura de cor fria (azul/anil) na paisagem terrestre, brilho suave nas estrelas principais, silhueta nítida da cordilheira."
+  },
+  {
+   "categoria": "Trilhas, Montanhas e Ar Livre",
+   "nome": "Chuva Torrencial na Trilha",
+   "numero": 106,
+   "prompt": "Aplique cena de chuva na montanha, efeito de umidade e brilho intenso nas superfícies molhadas (rochas e folhas), tons frios e dessaturados, contraste acentuado para realçar as gotas de chuva e o movimento da água, vinheta sutil."
+  },
+  {
+   "categoria": "Trilhas, Montanhas e Ar Livre",
+   "nome": "Pôr do Sol Fogo Alpino (Alpenglow)",
+   "numero": 107,
+   "prompt": "Aplique fenômeno de alpenglow nos cumes rochosos, cores vibrantes em magenta, rosa forte e laranja profundo nas montanhas, sombras azuladas contrastantes, saturação elevada nos tons quentes, transição suave e cinematográfica."
+  },
+  {
+   "categoria": "Trilhas, Montanhas e Ar Livre",
+   "nome": "Inverno Nevado e Radiante",
+   "numero": 108,
+   "prompt": "Transforme em paisagem de montanha coberta de neve sob luz solar brilhante, realces puros sem perda de detalhes na neve, sombras com leves tons azulados frios, aumento de nitidez nas texturas dos cristais de gelo, saturação equilibrada do céu."
+  },
+  {
+   "categoria": "Trilhas, Montanhas e Ar Livre",
+   "nome": "Dias Nublados e Difusos",
+   "numero": 109,
+   "prompt": "Aplique luz ultra-suave de dia totalmente nublado em trilha de altitude, baixo contraste geral, realce de tons médios para revelar detalhes nas rochas e arbustos, saturação natural e realista, atmosfera calma e contemplativa."
+  },
+  {
+   "categoria": "Trilhas, Montanhas e Ar Livre",
+   "nome": "Golden Hour Invernada",
+   "numero": 110,
+   "prompt": "Ajuste para fim de tarde de inverno na montanha, luz lateral longa e dourada projetando sombras compridas, tons quentes mesclados com o branco azulado da neve residual, nitidez moderada, granulação sutil."
+  },
+  {
+   "categoria": "Trilhas, Montanhas e Ar Livre",
+   "nome": "Trilha Tropical de Altitude",
+   "numero": 111,
+   "prompt": "Edite como cena de montanha tropical (Mata Atlântica), verde profundo e vibrante nas copas das árvores, saturação rica em tons esmeralda, contraste equilibrado, sombras profundas e misteriosas, iluminação filtrada por feixes de luz (god rays) entre a folhagem."
+  },
+  {
+   "categoria": "Trilhas, Montanhas e Ar Livre",
+   "nome": "Céu Estrelado com Lua Cheia",
+   "numero": 112,
+   "prompt": "Aplique iluminação de noite de luar brilhante iluminando os vales da montanha, iluminação prateada natural na paisagem, céu azul-escuro profundo com estrelas visíveis mas não dominantes, sombras suaves iluminadas pela lua, nitidez limpa."
+  },
+  {
+   "categoria": "Trilhas, Montanhas e Ar Livre",
+   "nome": "Ventos Fortes e Poeira em Altitude",
+   "numero": 113,
+   "prompt": "Ajuste para ambiente alpino árido e seco com ventos fortes, poeira ou partículas em suspensão iluminadas pela luz solar lateral, tons terrosos realçados (marrom, ocre, bege), alto contraste nas texturas de terra e cascalho, efeito de desfoque de movimento sutil ao fundo."
+  },
+  {
+   "categoria": "Trilhas, Montanhas e Ar Livre",
+   "nome": "Outono nas Encostas da Montanha",
+   "numero": 114,
+   "prompt": "Transforme em paisagem de montanha outonal, explosão de cores quentes (vermelho, amarelo, laranja, marrom) nas árvores da trilha, contraste médio-alto, saturação rica nas folhagens, sombras suaves, atmosfera acolhedora e épica."
+  },
+  {
+   "categoria": "Trilhas, Montanhas e Ar Livre",
+   "nome": "Nascer do Sol com Geada",
+   "numero": 115,
+   "prompt": "Ajuste para manhã fria de montanha com grama e rochas cobertas de geada, brilho cristalino nos pontos de gelo, tons pasteis no céu (rosa claro e azul celeste), contraste sutil para destacar a textura delicada do gelo matinal."
+  },
+  {
+   "categoria": "Trilhas, Montanhas e Ar Livre",
+   "nome": "Aurora / Madrugada Azul na Cordilheira",
+   "numero": 116,
+   "prompt": "Ajuste a foto para a fase pré-amanhecer na montanha, hora azul pura (blue hour), tons profundos de azul cobalto e índigo na paisagem, neve com brilho ciano suave, primeiras luzes quentes e tímidas surgindo no horizonte distante."
+  },
+  {
+   "categoria": "Trilhas, Montanhas e Ar Livre",
+   "nome": "Trilha Rochosa e Árida sob Sol Nublado",
+   "numero": 117,
+   "prompt": "Transforme a imagem em um cenário de rocha nua e cascalho sob luz difusa de nuvens finas, tons neutros e dessaturados, foco total na rugosidade e textura das pedras, contraste local aprimorado (clarity alto), visual documental e realista."
+  },
+  {
+   "categoria": "Trilhas, Montanhas e Ar Livre",
+   "nome": "Crepúsculo Dramático com Lua Crescente",
+   "numero": 118,
+   "prompt": "Aplique um céu do crepúsculo em gradiente do azul escuro para o laranja suave, lua crescente brilhante e nítida, montanhas recortadas em silhueta suave, iluminação ambiente equilibrada, clima de paz e vastidão."
+  },
+  {
+   "categoria": "Trilhas, Montanhas e Ar Livre",
+   "nome": "Tempestade de Neve Leve (Blizzard)",
+   "numero": 119,
+   "prompt": "Edite esta trilha sob neve caindo suavemente, flocos de neve visíveis em desfoque de movimento próximo à lente, visibilidade reduzida ao fundo, tons frios e monocromáticos (branco, cinza claro e azul gelo), atmosfera de desafio e isolamento."
+  },
+  {
+   "categoria": "Trilhas, Montanhas e Ar Livre",
+   "nome": "Pôr do Sol sobre o Mar de Nuvens",
+   "numero": 120,
+   "prompt": "Aplique a vista de cume de montanha acima das nuvens (sea of clouds), mar de nuvens branquinhas iluminadas em tons dourados pelo sol abaixo da linha de visão, céu limpo em degradê azul-escuro acima, contraste marcante e sensação de altitude extrema."
+  },
+  {
+   "categoria": "Simulação de Lentes Óticas & Câmeras DSLR",
+   "nome": "Lente Cinqüentinha (50mm f/1.4)",
+   "numero": 121,
+   "prompt": "Edite esta foto de celular para simular o visual de uma lente 50mm f/1.4 em câmera DSLR full-frame: desfoque de fundo natural e progressivo (bokeh circular suave), transição de foco impecável ao redor do sujeito, cores reais e profundidade de campo cinematográfica, preserve feições originais, sem distorção."
+  },
+  {
+   "categoria": "Simulação de Lentes Óticas & Câmeras DSLR",
+   "nome": "Lente Retrato Teleobjetiva (85mm f/1.4)",
+   "numero": 122,
+   "prompt": "Transforme a estética da foto para o padrão de uma lente retrato 85mm f/1.4: leve compressão de fundo, separação nítida entre sujeito e cenário, desfoque de fundo cremoso e elegante, iluminação modelada no rosto com textura de pele natural preservada; qualidade de estúdio DSLR, 4K."
+  },
+  {
+   "categoria": "Simulação de Lentes Óticas & Câmeras DSLR",
+   "nome": "Lente Documental de Rua (35mm f/1.4)",
+   "numero": 123,
+   "prompt": "Simule o visual de uma lente 35mm f/1.4 em câmera mirrorless: perspectiva realista e envolvente, nitidez no plano focal central com queda suave nas bordas, contraste equilibrado, microcontraste acentuado nas texturas urbanas ou da pele; estilo fotografia de rua profissional."
+  },
+  {
+   "categoria": "Simulação de Lentes Óticas & Câmeras DSLR",
+   "nome": "Grande Angular de Paisagem (24mm f/2.8)",
+   "numero": 124,
+   "prompt": "Ajuste a foto de celular para simular uma lente grande angular de 24mm f/2.8 profissional: perspectiva ampla e limpa, elimine a distorção digital de celular nas bordas, nitidez de ponta a ponta do primeiro ao último plano, alcance dinâmico expandido; fotorrealista."
+  },
+  {
+   "categoria": "Simulação de Lentes Óticas & Câmeras DSLR",
+   "nome": "Lente Macro de Detalhes (100mm f/2.8)",
+   "numero": 125,
+   "prompt": "Simule o visual de uma lente macro profissional de 100mm f/2.8: foco ultrafocado e nítido nas texturas do primeiro plano, desfoque total e suave no fundo (bokeh difuso), iluminação que revela detalhes microscópicos com fidelidade de cores; qualidade editorial."
+  },
+  {
+   "categoria": "Simulação de Lentes Óticas & Câmeras DSLR",
+   "nome": "Ciência de Cores Canon Full-Frame",
+   "numero": 126,
+   "prompt": "Aplique o perfil de cores e o balanço tonal característicos de uma câmera DSLR Canon full-frame: tons de pele quentes, suaves e naturais, transições de luz e sombra orgânicas, contraste moderado e agradável, ausência de ruído digital de smartphone; qualidade de impressão profissional."
+  },
+  {
+   "categoria": "Simulação de Lentes Óticas & Câmeras DSLR",
+   "nome": "Ciência de Cores Sony Alpha Mirrorless",
+   "numero": 127,
+   "prompt": "Reconfigure o tratamento visual para o padrão de uma câmera mirrorless Sony Alpha: nitidez cirúrgica nos detalhes finos, sombras limpas com recuperação total de informações, cores frias equilibradas e precisas, amplo alcance dinâmico entre céu e terra; visual moderno."
+  },
+  {
+   "categoria": "Simulação de Lentes Óticas & Câmeras DSLR",
+   "nome": "Estética Leica M Rangefinder",
+   "numero": 128,
+   "prompt": "Transforme a foto de celular para o padrão estético de uma câmera Leica com lente rangefinder: microcontraste rico, transições tonais profundas, pretos densos mas detalhados, saturação sutil e sofisticada, atmosfera atemporal; grão de filme extremamente fino."
+  },
+  {
+   "categoria": "Simulação de Lentes Óticas & Câmeras DSLR",
+   "nome": "Super Teleobjetiva de Ação (200mm f/2.8)",
+   "numero": 129,
+   "prompt": "Simule o visual de uma lente super teleobjetiva de 200mm f/2.8: forte compressão de perspectiva trazendo elementos do fundo para perto do sujeito, bokeh circular acentuado, foco cirúrgico no assunto principal, ausência de achatamento digital de celular."
+  },
+  {
+   "categoria": "Simulação de Lentes Óticas & Câmeras DSLR",
+   "nome": "Lente Tilt-Shift Arquitetônica (45mm)",
+   "numero": 130,
+   "prompt": "Simule uma lente tilt-shift de 45mm em câmera de médio formato: alinhamento óptico perfeito das linhas verticais sem estiramento digital, controle de perspectiva arquitetônica, plano focal inclinado com desfoque seletivo superior e inferior suave; visual imobiliário de altíssimo padrão."
+  },
+  {
+   "categoria": "Correção de Perfil de Lentes & Aberrações Óticas",
+   "nome": "Correção de Distorção em Barril (Barrel Distortion)",
+   "numero": 131,
+   "prompt": "Aplique correção geométrica de perfil de lente grande angular (16mm a 24mm): elimine a curvatura convexa (efeito barril) nas bordas da imagem, endireite colunas, paredes e linhas do horizonte sem cortar elementos essenciais do enquadramento; precisão óptica."
+  },
+  {
+   "categoria": "Correção de Perfil de Lentes & Aberrações Óticas",
+   "nome": "Correção de Distorção em Almofada (Pincushion)",
+   "numero": 132,
+   "prompt": "Corrija a distorção em almofada característica de lentes teleobjetivas (100mm a 300mm): elimine o curvamento côncavo interno nas linhas retas próximas às extremidades, restaurando a geometria ortogonal fiel do cenário e preservando a proporção real do sujeito."
+  },
+  {
+   "categoria": "Correção de Perfil de Lentes & Aberrações Óticas",
+   "nome": "Remoção de Aberração Cromática Lateral (Fringing)",
+   "numero": 133,
+   "prompt": "Execute limpeza óptica de aberração cromática lateral: elimine franjas roxas, magenta e verdes nas bordas de alto contraste (como galhos de árvores, cabelos e telhados contra o céu claro), mantendo a nitidez original sem dessaturar o restante da imagem."
+  },
+  {
+   "categoria": "Correção de Perfil de Lentes & Aberrações Óticas",
+   "nome": "Correção de Vinheta Óptica Natural (Falloff)",
+   "numero": 134,
+   "prompt": "Aplique perfil de correção de iluminação periférica da lente: neutralize o escurecimento indesejado nos quatro cantos (vinheta mecânica ou óptica de abertura máxima f/1.4), uniformizando a exposição do centro às bordas sem introduzir ruído de luminância."
+  },
+  {
+   "categoria": "Correção de Perfil de Lentes & Aberrações Óticas",
+   "nome": "Alinhamento Vertical Arquitetônico (Keystone)",
+   "numero": 135,
+   "prompt": "Corrija a distorção de perspectiva trapezoidal (efeito keystone) causada pela inclinação da câmera para cima: deixe todas as linhas verticais de edifícios e interiores rigorosamente paralelas às bordas verticais do quadro, mantendo a altura natural sem achatamento."
+  },
+  {
+   "categoria": "Correção de Perfil de Lentes & Aberrações Óticas",
+   "nome": "De-Fisheye / Retificação Ultra-Wide (10mm–14mm)",
+   "numero": 136,
+   "prompt": "Converta a projeção curvilínea de lente olho de peixe ou ultra-grande angular (12mm) para projeção retilínea natural: desfaça o arredondamento extremo das bordas, preserve proporções faciais e arquitetônicas e reconstrua as margens com fidelidade."
+  },
+  {
+   "categoria": "Correção de Perfil de Lentes & Aberrações Óticas",
+   "nome": "Correção de Distorção Bigode (Mustache Distortion)",
+   "numero": 137,
+   "prompt": "Aplique perfil óptico complexo para eliminar distorção ondulada (mustache distortion) típica de zooms padrão: corrija simultaneamente a curvatura em barril no centro e em almofada nos cantos, garantindo linhas horizontais perfeitamente retas de ponta a ponta."
+  },
+  {
+   "categoria": "Correção de Perfil de Lentes & Aberrações Óticas",
+   "nome": "Recuperação de Nitidez de Borda (Corner Sharpness)",
+   "numero": 138,
+   "prompt": "Aplique deconvolução óptica calibrada para compensar a perda de resolução nas bordas da lente: aumente o microcontraste e a definição nos cantos da imagem para igualar a nitidez do ponto focal central, sem criar halos de nitidez artificial."
+  },
+  {
+   "categoria": "Correção de Perfil de Lentes & Aberrações Óticas",
+   "nome": "Remoção de Flare, Véu e Ghosting de Lente",
+   "numero": 139,
+   "prompt": "Elimine reflexos internos indesejados (lens flare), manchas fantasmas coloridas (ghosting) e perda de contraste por véu atmosférico causados por luz forte incidindo diretamente no elemento frontal da lente; restaure pretos profundos e saturação fiel."
+  },
+  {
+   "categoria": "Correção de Perfil de Lentes & Aberrações Óticas",
+   "nome": "Correção de Aberração Esférica (Haze de Abertura Máxima)",
+   "numero": 140,
+   "prompt": "Corrija a suavidade excessiva e o brilho difuso (glow) de lentes rápidas usadas em abertura máxima (f/1.2 ou f/1.4): recupere contraste local e definição nos olhos e texturas finas mantendo o desfoque cremoso do plano de fundo."
+  },
+  {
+   "categoria": "Correção de Perfil de Lentes & Aberrações Óticas",
+   "nome": "Correção de Distorção de Lente de Smartphone (24mm/26mm)",
+   "numero": 141,
+   "prompt": "Remova o estiramento angular característico de câmeras de celular em selfies e retratos próximos: corrija o alargamento de extremidades e proporções faciais nas bordas do quadro, simulando a compressão óptica natural de uma lente 50mm."
+  },
+  {
+   "categoria": "Correção de Perfil de Lentes & Aberrações Óticas",
+   "nome": "Descompressão Anamórfica (Desqueeze 1.33x / 2.0x)",
+   "numero": 142,
+   "prompt": "Aplique descompressão horizontal de perfil de lente anamórfica (fator 1.33x ou 2.0x): restaure as proporções circulares e anatômicas reais da cena, preservando o bokeh oval característico e os reflexos lineares horizontais cinematográficos."
+  },
+  {
+   "categoria": "Correção de Perfil de Lentes & Aberrações Óticas",
+   "nome": "Remoção de Aberração Cromática Longitudinal (LoCA / Bokeh Fringing)",
+   "numero": 143,
+   "prompt": "Elimine contornos magenta nas áreas desfocadas em primeiro plano e contornos esverdeados nas áreas desfocadas ao fundo (aberração cromática axial em lentes claras), neutralizando as cores do bokeh para cinza ou branco natural."
+  },
+  {
+   "categoria": "Correção de Perfil de Lentes & Aberrações Óticas",
+   "nome": "Correção de Curvatura de Campo (Field Curvature)",
+   "numero": 144,
+   "prompt": "Compense a curvatura de campo óptica em fotografias de paisagem e reprodução plana: traga as bordas laterais para o mesmo plano de foco nítido do centro da imagem, garantindo uniformidade focal em toda a extensão do quadro."
+  },
+  {
+   "categoria": "Correção de Perfil de Lentes & Aberrações Óticas",
+   "nome": "Correção de Coma Sagital em Astrofotografia",
+   "numero": 145,
+   "prompt": "Corrija a aberração óptica de coma nos cantos de fotografias noturnas estreladas: transforme estrelas esticadas em formato de asa ou cometa nas extremidades do quadro em pontos circulares precisos e nítidos."
+  },
+  {
+   "categoria": "Correção de Perfil de Lentes & Aberrações Óticas",
+   "nome": "Neutralização de Dominante de Cor de Lente (Color Cast)",
+   "numero": 146,
+   "prompt": "Neutralize desvios cromáticos causados pelo revestimento (coating) de lentes vintage ou filtros ND baratos (dominante esverdeada ou magenta): calibre o balanço de branco neutro preservando a fidelidade absoluta dos tons de pele e brancos."
+  },
+  {
+   "categoria": "Correção de Perfil de Lentes & Aberrações Óticas",
+   "nome": "Correção de Difração em Aberturas Fechadas (f/16–f/22)",
+   "numero": 147,
+   "prompt": "Recupere a micro-nitidez perdida por difração óptica em fotografias capturadas com diafragma muito fechado (f/16 ou f/22): restaure a clareza de texturas finas em rochas, tecidos e folhagens sem amplificar o ruído do sensor."
+  },
+  {
+   "categoria": "Correção de Perfil de Lentes & Aberrações Óticas",
+   "nome": "Calibração de Perfil Zoom Super-Tele (100–400mm)",
+   "numero": 148,
+   "prompt": "Aplique perfil óptico completo para lente super-teleobjetiva zoom: corrija leve distorção em almofada, compense a queda de contraste atmosférico à longa distância (dehaze óptico sutil) e maximize o microcontraste no sujeito principal."
+  },
+  {
+   "categoria": "Correção de Perfil de Lentes & Aberrações Óticas",
+   "nome": "Nivelamento de Horizonte e Rotação Axial (Roll Correction)",
+   "numero": 149,
+   "prompt": "Execute nivelamento de precisão giroscópica: corrija inclinações angulares sutis do eixo da câmera alinhando o horizonte marítimo ou linhas arquitetônicas horizontais a exatamente zero grau, preenchendo as bordas inteligentemente."
+  },
+  {
+   "categoria": "Correção de Perfil de Lentes & Aberrações Óticas",
+   "nome": "Perfil Óptico Mestre (All-in-One Lens Calibration)",
+   "numero": 150,
+   "prompt": "Aplique pacote completo de correção óptica profissional: corrija distorções geométricas de lente, neutralize vinheta periférica, remova aberrações cromáticas laterais e axiais, equilibre a nitidez centro-borda e preserve 100% da resolução original, 8K."
+  },
+  {
+   "categoria": "Color Grading Cinematográfico & LUTs",
+   "nome": "Preset Kodak Vision3 500T (Noturno Cinema)",
+   "numero": 151,
+   "prompt": "Aplique color grading baseado em película cinematográfica Kodak Vision3 500T: sombras frias em ciano profundo, luzes artificiais em âmbar rico, halation vermelho sutil ao redor de fontes de luz intensa e grão orgânico fino."
+  },
+  {
+   "categoria": "Color Grading Cinematográfico & LUTs",
+   "nome": "Preset Cinestill 800T (Halation Neon)",
+   "numero": 152,
+   "prompt": "Simule o perfil de filme Cinestill 800T: realces luminosos com halo avermelhado característico, tons de pele equilibrados sob luz mista, sombras azul-petróleo profundas e atmosfera cinematográfica noturna de alta definição."
+  },
+  {
+   "categoria": "Color Grading Cinematográfico & LUTs",
+   "nome": "Preset Bleach Bypass (Prata Retida)",
+   "numero": 153,
+   "prompt": "Aplique processamento cinematográfico Bleach Bypass: alta retenção de contraste, saturação reduzida em 40%, pretos profundos e densos, realces metálicos brilhantes e textura dramática; ideal para ação, retrato editorial e arquitetura."
+  },
+  {
+   "categoria": "Color Grading Cinematográfico & LUTs",
+   "nome": "Preset Fujifilm Classic Chrome (Documental)",
+   "numero": 154,
+   "prompt": "Aplique simulação de filme Fujifilm Classic Chrome: tons dessaturados e sofisticados, verdes escuros e sóbrios, azuis com leve toque ciano, sombras duras e transição tonal suave nos realces; estética de fotojornalismo."
+  },
+  {
+   "categoria": "Color Grading Cinematográfico & LUTs",
+   "nome": "Preset Teal & Orange Suavizado (Blockbuster Natural)",
+   "numero": 155,
+   "prompt": "Aplique graduação Teal & Orange moderna e refinada: separe tons de pele (aquecidos em pêssego/dourado natural) de fundos em azul-petróleo dessaturado, mantendo brancos neutros e pretos puros sem aspecto artificial."
+  },
+  {
+   "categoria": "Color Grading Cinematográfico & LUTs",
+   "nome": "Preset Ilford HP5 Plus 400 (P&B Jornalístico)",
+   "numero": 156,
+   "prompt": "Converta para simulação de filme preto e branco Ilford HP5 Plus 400: ampla latitude tonal, pretos profundos sem empastamento, curva S suave, granulação clássica visível nos tons médios e textura documental autêntica."
+  },
+  {
+   "categoria": "Color Grading Cinematográfico & LUTs",
+   "nome": "Preset Nordeste / Deserto Solar (Warm Ochre)",
+   "numero": 157,
+   "prompt": "Aplique paleta cinematográfica árida e solar: realce tons de ocre, terracota e areia dourada, reduza o verde para oliva seco, céu azul cobalto limpo e contraste elevado sob luz solar intensa."
+  },
+  {
+   "categoria": "Color Grading Cinematográfico & LUTs",
+   "nome": "Preset Nórdico Escandinavo (Cool Matte)",
+   "numero": 158,
+   "prompt": "Aplique preset minimalista nórdico: pretos levemente elevados (matte black), temperatura fria neutra, verdes dessaturados para musgo acinzentado, brancos limpos e baixa saturação geral; estética limpa e contemporânea."
+  },
+  {
+   "categoria": "Color Grading Cinematográfico & LUTs",
+   "nome": "Preset Ektachrome E100 (Slide Vibrante)",
+   "numero": 159,
+   "prompt": "Simule filme positivo Kodak Ektachrome E100: contraste limpo, brancos neutros e cristalinos, azuis profundos e fiéis, reprodução vibrante de cores primárias e nitidez excepcional para moda e paisagem."
+  },
+  {
+   "categoria": "Color Grading Cinematográfico & LUTs",
+   "nome": "Preset Golden Film Matte (Casamento & Editorial)",
+   "numero": 160,
+   "prompt": "Aplique preset editorial quente com curva de tons suave: realces cremosos sem estouro, sombras levemente levantadas, verdes suaves e oliva, tons de pele luminosos e naturais; acabamento atemporal."
+  },
+  {
+   "categoria": "Iluminação de Estúdio Comercial & Editorial",
+   "nome": "Esquema Butterfly / Paramount",
+   "numero": 161,
+   "prompt": "Aplique iluminação clássica de estúdio Butterfly: luz principal alta e frontal criando uma sombra simétrica delicada logo abaixo do nariz, realce nas maçãs do rosto, brilho nos olhos e pele impecável; retrato glamour."
+  },
+  {
+   "categoria": "Iluminação de Estúdio Comercial & Editorial",
+   "nome": "Clamshell Lighting (Beleza & Cosméticos)",
+   "numero": 162,
+   "prompt": "Aplique iluminação Clamshell (concha): luz principal superior suave combinada com rebatedor inferior preenchendo sombras abaixo do queixo e olhos, pele luminosa e uniforme, catchlight duplo nos olhos; campanha de beleza."
+  },
+  {
+   "categoria": "Iluminação de Estúdio Comercial & Editorial",
+   "nome": "Rim Light Duplo (Recorte Esportivo)",
+   "numero": 163,
+   "prompt": "Adicione duas luzes de recorte (rim lights) laterais traseiras frias e intensas delineando ombros, músculos e contorno do sujeito contra um fundo escuro texturizado, mantendo iluminação frontal controlada e dramática."
+  },
+  {
+   "categoria": "Iluminação de Estúdio Comercial & Editorial",
+   "nome": "Luz de Estúdio com Gobo (Sombras Arquitetônicas)",
+   "numero": 164,
+   "prompt": "Projete sombras geométricas definidas de persianas ou folhagens sobre o sujeito e o fundo neutro usando modificador gobo óptico, criando contraste editorial sofisticado e profundidade visual."
+  },
+  {
+   "categoria": "Iluminação de Estúdio Comercial & Editorial",
+   "nome": "High-Key Comercial Fundo Infinito",
+   "numero": 165,
+   "prompt": "Transforme o cenário em estúdio high-key com ciclorama branco infinito perfeitamente iluminado, sombras suaves ancorando os pés ou base do objeto no chão, cores vibrantes e fidelidade comercial absoluta."
+  },
+  {
+   "categoria": "Iluminação de Estúdio Comercial & Editorial",
+   "nome": "Low-Key Chiaroscuro Escultural",
+   "numero": 166,
+   "prompt": "Aplique iluminação dramática Chiaroscuro em estúdio low-key: 70% do quadro em sombras profundas, luz direcional estreita (grid/snoot) iluminando apenas o rosto ou detalhe principal, alto impacto emocional."
+  },
+  {
+   "categoria": "Iluminação de Estúdio Comercial & Editorial",
+   "nome": "Iluminação de Joias e Metais (Stripbox)",
+   "numero": 167,
+   "prompt": "Aplique iluminação de estúdio com softboxes estreitos (stripboxes) para fotografia de joias, relógios e vidros: crie gradientes especulares limpos nas superfícies metálicas, elimine reflexos indesejados e maximize o brilho das pedras."
+  },
+  {
+   "categoria": "Iluminação de Estúdio Comercial & Editorial",
+   "nome": "Gel Colorido Editorial (Dupla Temperatura)",
+   "numero": 168,
+   "prompt": "Aplique iluminação de estúdio com géis coloridos: luz principal quente (laranja/âmbar) de um lado e luz de preenchimento fria (azul ciano) do lado oposto, criando transição cromática moderna na pele e no fundo."
+  },
+  {
+   "categoria": "Iluminação de Estúdio Comercial & Editorial",
+   "nome": "Octabox Gigante Difuso (Lookbook Moda)",
+   "numero": 169,
+   "prompt": "Simule iluminação com octabox de 150cm próximo ao modelo: luz envolvente de queda ultra-suave, transições tonais delicadas nos tecidos e roupas, cores fiéis ao catálogo e textura natural preservada."
+  },
+  {
+   "categoria": "Iluminação de Estúdio Comercial & Editorial",
+   "nome": "Cross-Polarization (Zero Reflexo em Pele/Superfície)",
+   "numero": 170,
+   "prompt": "Simule fotografia com polarização cruzada: elimine completamente o brilho especular e oleosidade da pele ou reflexos em embalagens plásticas e pinturas, revelando a cor pura e a microtextura real da superfície."
+  },
+  {
+   "categoria": "Especial do Guia",
+   "nome": "Especial: Hora Dourada Dramática + Calibração Óptica",
+   "numero": 171,
+   "prompt": "Edite esta foto em um estilo dramático de hora dourada com calibração óptica profissional: corrija distorções geométricas de lente e aberrações cromáticas, realce a luz natural do sol poente criando tons quentes dourados e alaranjados intensos, com sombras profundas e definidas que adicionam profundidade e impacto à imagem. Aumente o contraste entre luz e sombra, mantendo detalhes nas áreas claras e escuras. Preserve a aparência original do sujeito e do cenário, sem distorções, sem alterar a expressão facial ou as proporções. Saída em alta resolução, 4K/8K, qualidade profissional. Variações conforme a foto — retrato: com luz de contorno dourada no cabelo e na pele, compressão óptica equivalente a 85mm e tons de pele naturais; paisagem/trilha: realce o céu com tons rosados e dourados, corrija a vinheta periférica e aprofunde as sombras de árvores e montanhas; produto/arquitetura: alinhe linhas verticais perfeitamente, elimine reflexos indesejados e destaque o contorno com luz dourada."
+  }
+ ]
+}

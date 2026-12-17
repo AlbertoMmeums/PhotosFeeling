@@ -32,7 +32,3 @@ Depois de instalado, ele abre como aplicativo, com ícone próprio, e funciona s
 - `sw.js` — funcionamento offline
 - `icons/` — ícones 192×192 e 512×512
 - `catalogo.json` — catálogo dos 171 presets extraído do guia
-
-## Hospedagem
-
-Basta publicar esta pasta em qualquer hospedagem de sites estáticos com HTTPS (por exemplo, GitHub Pages, Netlify ou Vercel). Não há servidor nem banco de dados: tudo roda no aparelho do usuário.

@@ -13,22 +13,3 @@ Aplicativo independente (PWA) criado a partir do espaço Edição Fotográfica S
 
 Neste aplicativo independente, a análise e a edição rodam **no próprio aparelho** — a foto não sai do dispositivo. A remoção de distrações usa preenchimento local do entorno e os prompts viram receitas de luz/cor/nitidez. O texto integral de cada prompt continua disponível para copiar e usar num editor de IA.
 
-Para edição generativa completa (remoção inteligente, reconstrução de fundo), o próximo passo é ligar o aplicativo a um serviço de IA com chave própria — isso envolve custo por foto editada.
-
-## Como instalar
-
-O aplicativo precisa estar hospedado num endereço HTTPS para o navegador oferecer a instalação:
-
-- **Android (Chrome):** abra o endereço do aplicativo → menu ⋮ → **Instalar aplicativo** (ou “Adicionar à tela inicial”).
-- **Windows (Chrome/Edge):** abra o endereço → ícone de instalação na barra de endereço → **Instalar**.
-- **iPhone (Safari):** abra o endereço → Compartilhar → **Adicionar à Tela de Início**.
-
-Depois de instalado, ele abre como aplicativo, com ícone próprio, e funciona sem internet para o fluxo local.
-
-## Arquivos
-
-- `index.html` — o aplicativo (página única, catálogo embutido)
-- `manifest.webmanifest` — manifesto de instalação
-- `sw.js` — funcionamento offline
-- `icons/` — ícones 192×192 e 512×512
-- `catalogo.json` — catálogo dos 171 presets extraído do guia
